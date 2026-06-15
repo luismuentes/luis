@@ -1,0 +1,10 @@
+{
+  "name": "Control Electoral LM",
+  "description": "Aplicación de control electoral para gestionar miembros, registrar votos en Google Sheets, y escanear actas a Google Drive.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
